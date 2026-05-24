@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Panel</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+  <div class="flex">
+
+    <!-- SIDEBAR -->
+    <div class="w-64 bg-gray-800 text-white min-h-screen fixed">
+      <div class="p-4 text-xl font-bold border-b border-gray-700">
+        🎓 Admin Kampus
+      </div>
+      <ul class="mt-2">
+        <li class="p-3 hover:bg-gray-700">
+          <a href="/">📊 Dashboard</a>
+        </li>
+        <li class="p-3 hover:bg-gray-700">
+          <a href="/mahasiswa">👨‍🎓 Mahasiswa</a>
+        </li>
+        <li class="p-3 hover:bg-gray-700">
+          <a href="/jurusan">🏫 Jurusan</a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="flex-1 ml-64">
+
+      <!-- NAVBAR -->
+      <div class="bg-white shadow p-4 flex justify-between items-center">
+        <h1 class="font-bold text-gray-700">Sistem Informasi Kampus</h1>
+        <div class="text-sm text-gray-500">👤 Admin</div>
+      </div>
+
+      <!-- PAGE CONTENT -->
+      <div class="p-6">
+        {{content}}
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>
